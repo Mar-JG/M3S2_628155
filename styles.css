@@ -1,0 +1,30 @@
+.card {
+    display: block;
+    width: 300px;
+    background-color:lightcyan;
+    border: 2px solid gray;
+    border-radius: 10px;
+    padding: 20px;
+    margin: auto;
+}
+
+.card:hover{background-color: rgb(203, 250, 250);}
+
+.resaltado{
+    color: red;
+    font-weight: bold;
+    border-bottom: 2px dotted red;
+}
+
+ul li:first-child{color:lightcoral;}
+
+ul li:hover{background-color: lightskyblue; cursor: pointer;}
+
+.extra-info{
+    color:green;
+    display: none;
+}
+
+#toggleInfo:checked ~ .extra-info {
+    display: inline;
+}
